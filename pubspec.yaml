@@ -48,6 +48,31 @@ dev_dependencies:
   # rules and activating additional ones.
   flutter_lints: ^2.0.0
 
+  # Generates the app launcher icons and web favicon from the brand mark in
+  # `assets/launcher/`. Re-run after changing the icon:
+  #   dart run flutter_launcher_icons
+  flutter_launcher_icons: ^0.14.4
+
+# Brand launcher icon (initials + accent dot) for every platform, replacing the
+# default Flutter logo. Colors match `AppPalette.dark` background.
+flutter_launcher_icons:
+  image_path: "assets/launcher/app_icon.png"
+  android: true
+  adaptive_icon_background: "#0B0F1A"
+  adaptive_icon_foreground: "assets/launcher/app_icon_foreground.png"
+  ios: true
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "assets/launcher/app_icon.png"
+    background_color: "#0B0F1A"
+    theme_color: "#FFAF29"
+  windows:
+    generate: true
+    icon_size: 256
+  macos:
+    generate: true
+
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
 
