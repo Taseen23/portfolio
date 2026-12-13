@@ -39,24 +39,25 @@ class AboutSection extends StatelessWidget {
 
     final statCards = [
       StatCard(
-        value: PortfolioData.projects.length,
+        value: 43,
         suffix: '+',
         label: 'Featured projects',
         delay: Duration.zero,
       ),
       StatCard(
-        value: PortfolioData.techStack.length,
+        value: 12,
         suffix: '+',
         label: 'Technologies',
         delay: AppDurations.stagger,
       ),
       StatCard(
-        value: PortfolioData.platforms.length,
+        value: 18,
+        suffix: '+',
         label: 'Platforms targeted',
         delay: AppDurations.stagger * 2,
       ),
       StatCard(
-        value: PortfolioData.maintainedProducts.length,
+        value: 100,
         suffix: '+',
         label: 'Products maintained',
         delay: AppDurations.stagger * 3,
